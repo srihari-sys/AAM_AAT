@@ -69,11 +69,10 @@ int Solution::isScramble(const string A, const string B) {
 | **Case 3** | `world` | `world` | `1` |
 
 ### Test Case 1 (`phqtrnilf`, `ilthnqrpf` -> `0`)
-```<img width="455" height="202" alt="image" src="https://github.com/user-attachments/assets/d5aa9dee-c993-446c-b72c-43a24b372d26" />
+![Test Case 1 Output](images/output1.png)
 
 ### Test Case 2 (`hello`, `oelhl` -> `1`)
-<img width="455" height="198" alt="image" src="https://github.com/user-attachments/assets/34f64146-55e3-475a-b231-d28237163bf4" />
-
+![Test Case 2 Output](images/output2.png)
 
 ### Test Case 3 (`world`, `world` -> `1`)
-<img width="455" height="207" alt="image" src="https://github.com/user-attachments/assets/e54c5bdc-b91d-4236-bc9e-00831e8c8643" />
+![Test Case 3 Output](images/output3.png)
